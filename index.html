@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Position Demo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Top Menu -->
+    <nav class="top-menu">
+        <div class="logo">
+            <!-- CSS3 SVG ICON -->
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 452 520" width="32" height="32">
+                <path fill="#264de4" d="M41 460L0 0h452l-41 460-185 52"/>
+                <path fill="#2965f1" d="M226 472l149-41 35-394H226"/>
+                <path fill="#ebebeb" d="M226 208H128l4 45h94v-45zm0 90h-90l6 66 84 23v-89z"/>
+                <path fill="#fff" d="M226 208v45h86l-8 88-78 22v89l149-41 20-223H226zm0-90v45h178l3-45H226z"/>
+            </svg>
+        </div>
+        <ul>
+            <li>relative</li>
+            <li>absolute</li>
+            <li>fixed</li>
+            <li>sticky</li>
+            <li>z-index</li>
+        </ul>
+    </nav>
+
+    <!-- Position Header -->
+    <div class="section-title">Position</div>
+
+    <!-- Position Demo Boxes -->
+    <div class="position-demo">
+        <div class="box relative">
+            <div class="abs-box">absolute</div>
+            <div class="rel-box">relative</div>
+        </div>
+        <div class="box relative">
+            <div class="abs-box round">absolute</div>
+            <div class="rel-box">relative</div>
+        </div>
+        <div class="box relative">
+            <div class="abs-box">absolute</div>
+            <div class="rel-box">relative</div>
+        </div>
+    </div>
+
+    <!-- Information Header -->
+    <div class="section-title">Information</div>
+
+    <!-- Information Cards -->
+    <div class="info-section">
+        <div class="info-card">
+            <h3>Static</h3>
+            <p>Position default holati static, bu holatda top, left, right, bottom ishlamaydi.</p>
+        </div>
+        <div class="info-card">
+            <h3>Relative</h3>
+            <div class="relative-demo">
+                <div class="abs-small"></div>
+                <img class="box" src="image 3.png" alt="">
+            </div>
+        </div>
+        <div class="info-card">
+            <h3>Absolute</h3>
+            <div class="relative-demo">
+                <div class="abs-small"></div>
+                <img class="box1" src="image 2.png" alt="">
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
